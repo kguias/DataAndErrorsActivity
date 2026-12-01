@@ -1,0 +1,7 @@
+product_id,product_name,price,stock
+P001,Keyboard,750,15
+P002,Mouse,450,20
+P003,Monitor,5500,8
+P004,Headset,1200,10
+P005,Webcam,1500,5
+P006,USB Cable,150,30   
